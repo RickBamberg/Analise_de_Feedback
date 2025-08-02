@@ -83,8 +83,8 @@ Os dois pipelines salvos (`.pkl`) foram carregados em uma aplicação Flask, que
 
 **2. Clone o Repositório:**
 ```bash
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
-cd nome-do-repositorio
+git clone https://github.com/RickBamberg/Analise_de_Feedback.git  
+cd Analise_de_Feedback
 ```
 
 **3. Crie e Ative um Ambiente Virtual (Recomendado):**
